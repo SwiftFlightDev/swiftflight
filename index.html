@@ -3,13 +3,69 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>SwiftFlight</title>
-<style>body{font:17px/1.6 system-ui,sans-serif;max-width:42rem;margin:0 auto;padding:2rem 1.25rem;color:#1b1f24;background:#fff}h1{line-height:1.2}h2{font-size:1.1rem;margin:1.8rem 0 .3rem}p{margin:.3rem 0}a{color:#9a4b00}mark{background:#ffe08a}@media(prefers-color-scheme:dark){body{color:#e8eaed;background:#14171a}a{color:#ffab4d}mark{color:#000}}</style>
+<title>SwiftFlight, a flight simulator for iPhone and iPad</title>
+<meta name="description" content="A flight simulator for iPhone and iPad with 16 airplanes and six maps.">
+<meta name="theme-color" content="#0b0f18">
+<link rel="icon" type="image/png" href="img/icon.png">
+<link rel="apple-touch-icon" href="img/icon.png">
+<link rel="stylesheet" href="style.css">
+<meta property="og:type" content="website">
+<meta property="og:title" content="SwiftFlight">
+<meta property="og:description" content="A flight simulator for iPhone and iPad.">
+<meta property="og:url" content="https://swiftflightdev.github.io/swiftflight/">
+<meta property="og:image" content="https://swiftflightdev.github.io/swiftflight/img/thumbnail.jpg">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta name="twitter:card" content="summary_large_image">
 </head>
 <body>
-<h1>SwiftFlight</h1>
-<p>A flight simulator for iPhone and iPad.</p>
-<p><a href="support.html">Support</a></p>
-<p><a href="privacy.html">Privacy policy</a></p>
+<header class="open">
+<picture><source media="(max-width:52rem)" srcset="img/runway-phone.jpg"><img src="img/runway.jpg" alt="An SF38 with its landing lights on, on the runway in Istanbul at dusk"></picture>
+<nav aria-label="Main"><a class="home" href="./"><img src="img/icon.png" alt="">SwiftFlight</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav>
+<div class="title"><h1>SwiftFlight</h1><p>A flight simulator for iPhone and iPad. In development for the App Store.</p><a class="button" href="#hangar">See the airplanes</a></div>
+</header>
+<main>
+<section class="airlines">
+<div class="say"><h2>Every airline here is made up</h2><p class="soft">Each has its own colors, and some airplanes wear a special painting. All pictures on this page are from the game.</p></div>
+<figure><img src="img/nordhanse.jpg" width="1800" height="708" alt="SF73 with a glass front painted along its body, under evening clouds" loading="lazy"><figcaption><b>Nordhanse</b> with the Concert Hall painting</figcaption></figure>
+<figure><img src="img/yayla.jpg" width="1800" height="708" alt="SF95-E2 with a red pattern of lamps on its tail" loading="lazy"><figcaption><b>Yayla</b> with the Thousand Lamps</figcaption></figure>
+<figure><img src="img/guneya.jpg" width="1800" height="708" alt="SF75 with painted tiles and a tulip on its tail, over the sea" loading="lazy"><figcaption><b>Güneya</b> with the Painted Tiles</figcaption></figure>
+</section>
+<section class="hangar" id="hangar">
+<h2>Choose from 16 airplanes</h2>
+<div class="stand">
+<div><img id="plane" src="img/plane-sf38.png" width="720" height="320" alt=""><div class="shown" aria-live="polite"><h3 id="name">SF38</h3><p class="soft" id="about">Two full passenger decks and four engines.</p></div></div>
+<div class="names" role="group" aria-label="Airplanes"><button type="button" aria-pressed="false" data-pic="sf17" data-text="A small propeller airplane, good for a first landing." data-free>SF17</button><button type="button" aria-pressed="false" data-pic="sf73" data-text="A twin-engine airliner in four lengths." data-free>SF73</button><button type="button" aria-pressed="false" data-pic="sf22" data-text="A small airliner in two lengths." data-free>SF22</button><button type="button" aria-pressed="false" data-pic="sf32" data-text="A family of three lengths with old and new engines.">SF32</button><button type="button" aria-pressed="false" data-pic="sf95-e2" data-text="A regional jet with large, quiet engines.">SF95-E2</button><button type="button" aria-pressed="false" data-pic="sf75" data-text="A long, slim airliner with a lot of power.">SF75</button><button type="button" aria-pressed="false" data-pic="sf33" data-text="A wide airliner, also as a freighter and with an extra large body.">SF33</button><button type="button" aria-pressed="false" data-pic="sf11" data-text="Three engines, one of them in the tail.">SF11</button><button type="button" aria-pressed="false" data-pic="sf10-tanker" data-text="Drops red retardant on wildfires.">SF10 Tanker</button><button type="button" aria-pressed="false" data-pic="sf89" data-text="A long-distance airliner with wings that bend upward.">SF89</button><button type="button" aria-pressed="false" data-pic="sf77" data-text="A long, wide airliner with two very large engines.">SF77</button><button type="button" aria-pressed="false" data-pic="sf74" data-text="Four engines and an upper deck.">SF74</button><button type="button" aria-pressed="true" data-pic="sf38" data-text="Two full passenger decks and four engines.">SF38</button><button type="button" aria-pressed="false" data-pic="sf35" data-text="A fighter with one engine.">SF35</button><button type="button" aria-pressed="false" data-pic="sf-x" data-text="A fighter with two engines.">SF-X</button><button type="button" aria-pressed="false" data-pic="sf-k" data-text="A jet drone without a cockpit.">SF-K</button></div>
+</div>
+</section>
+<section class="places">
+<div class="say"><h2>Land at Heathrow, or on an island</h2><p class="soft">The maps are built from satellite pictures and open map data, with the real runways and streets. They are stored on your device, so you can fly offline.</p></div>
+<figure><img src="img/london.jpg" width="640" height="720" alt="Tower Bridge and the towers of the City of London from the air" loading="lazy"><figcaption><b>London</b></figcaption></figure>
+<figure><img src="img/istanbul.jpg" width="640" height="720" alt="A bridge over the Bosphorus in Istanbul" loading="lazy"><figcaption><b>Istanbul</b></figcaption></figure>
+<figure><img src="img/hamburg.jpg" width="640" height="720" alt="The airfield of Finkenwerder on the Elbe near Hamburg" loading="lazy"><figcaption><b>Hamburg</b></figcaption></figure>
+<dl>
+<div><dt>London</dt><dd>Heathrow, Gatwick, Stansted, Luton, London City, Biggin Hill</dd></div>
+<div><dt>Istanbul</dt><dd>Istanbul Airport, Sabiha Gökçen, Atatürk, Hezarfen, Samandıra</dd></div>
+<div><dt>Hamburg</dt><dd>Hamburg Airport, Finkenwerder, Uetersen</dd></div>
+<div><dt>Valencia</dt><dd>Valencia, Alicante, Castellón, Requena</dd></div>
+<div><dt>Caribbean</dt><dd>St. Maarten, St. Barths, Grand Case, Anguilla, Saba, St. Eustatius</dd></div>
+<div><dt>Kayseri</dt><dd>Kayseri Airport and three invented airfields</dd></div>
+</dl>
+</section>
+<section class="wide"><img src="img/clouds.jpg" alt="SF95-E2 with its wheels down between tall gray clouds" loading="lazy"><div class="say"><h2>Fly in today’s weather</h2><p class="soft">With a connection, the game can load the current weather at the airport. You can also set clouds, wind and the time of day yourself.</p></div></section>
+<section class="damage"><div class="say"><h2>Hard landings bend metal</h2><p class="soft">Hit the ground too hard and the airplane crumples where it was hit. If it still flies, you can try to take off with the damage.</p></div><figure><img src="img/crash.jpg" width="1800" height="708" alt="An airliner resting on its crushed nose on the runway" loading="lazy"></figure></section>
+<section class="wide"><img src="img/touchdown.jpg" alt="Nordhanse SF32 touching down with smoke from its tires" loading="lazy"><div class="say"><h2>Earn your next airplane</h2><p class="soft">Challenges and jobs pay money in the game. You spend it on airplanes, maps and paintings.</p></div></section>
+<section class="full"><div class="say"><h2>Free to start</h2><p>The SF17, SF22 and SF73 are included, with the Caribbean and Kayseri. One purchase opens the rest for unlocking. There is no subscription and there are no ads.</p></div></section>
+</main>
+<footer><a href="support.html">Support</a><a href="privacy.html">Privacy policy</a><a href="mailto:swiftflight@web.de">swiftflight@web.de</a><p>Map data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors. Contains modified Copernicus Sentinel data. SF17 model based on “FREE Cessna 172SP” by NLM, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, changed. SwiftFlight is not connected with any airplane maker, airline or airport.</p></footer>
+<script>
+const plane=document.getElementById('plane'),names=[...document.querySelectorAll('.names button')];
+names.forEach(b=>b.addEventListener('click',()=>{
+ names.forEach(o=>o.setAttribute('aria-pressed',o===b));
+ document.getElementById('name').textContent=b.textContent;
+ document.getElementById('about').textContent=b.dataset.text+('free' in b.dataset?' Included for free.':'');
+ const next=new Image();next.onload=()=>{if(b.getAttribute('aria-pressed')!=='true')return;plane.classList.remove('in');plane.src=next.src;void plane.offsetWidth;plane.classList.add('in')};next.src='img/plane-'+b.dataset.pic+'.png';
+}));
+</script>
 </body>
 </html>
