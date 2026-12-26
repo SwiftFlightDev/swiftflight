@@ -5,9 +5,9 @@ const calm=matchMedia('(prefers-reduced-motion:reduce)'),slope=Math.tan(3*Math.P
 let plane=planes[0],m=8,c=0,mid=0,tall=800,touch=250,last=null,trail=[],isDown=false,isPhone=false;
 
 function measure(){
-  const w=document.documentElement.clientWidth; isPhone=matchMedia('(max-width:52rem)').matches; tall=stage.clientHeight;
+  const w=document.documentElement.clientWidth; isPhone=matchMedia('(max-width:52rem) and (orientation:portrait),(max-width:36rem)').matches; tall=stage.clientHeight;
   m=flight.querySelector('.ground').clientWidth/200; c=w*(isPhone?.5:.7);
-  const size=plane.length*m; mid=isPhone?tall-Math.max(size,30*m)*.5-tall*.03:Math.max(tall*.53,size*.5+20);
+  const size=plane.length*m; mid=isPhone?Math.max(tall-Math.max(size,30*m)*.5-tall*.03,Math.min($('.open p').offsetTop+$('.open').offsetTop+$('.open p').offsetHeight+12+size*.5,tall)):Math.max(tall*.53,size*.5+20);
   // The wheels touch when the board comes into view.
   touch=Math.max(130,(landing.offsetTop+landing.offsetParent.offsetTop)/m-400+(isPhone?20:12));
   for(const e of[body,shadow]){e.style.width=plane.w/plane.scale*m+'px';e.style.height=plane.h/plane.scale*m+'px'}

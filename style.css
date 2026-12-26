@@ -103,8 +103,8 @@ footer p{width:100%;padding-right:max(0rem,100% - 50rem);font-size:1rem;color:#b
 .page h2{font-size:1.4rem;letter-spacing:-.01em;line-height:1.25;margin:2.2rem 0 .35rem}
 .page p{margin:.4rem 0;overflow-wrap:break-word}
 
-@media (max-width:52rem){
- :root{--m:calc(100vw/96);--c:50vw;--col:100%}
+@media (max-width:52rem) and (orientation:portrait),(max-width:36rem){
+ :root{--m:clamp(100vw/118,(100svh - 24rem)/74,100vw/96);--c:50vw;--col:100%}
  h2{font-size:2.3rem}
  .shade{width:100%;background:rgb(3 48 54/.34);height:calc(260*var(--m))}
  .shade.dusk{background:rgb(15 14 19/.5)}
@@ -127,6 +127,12 @@ footer p{width:100%;padding-right:max(0rem,100% - 50rem);font-size:1rem;color:#b
  .cans{grid-template-columns:repeat(4,1fr);row-gap:.9rem}
  .cans button{font-size:.95rem}
  .jobs header{position:static}
+}
+@media (max-height:30rem) and (orientation:landscape) and (min-width:36.01rem){
+ :root{--col:42vw}
+ .open h1{font-size:2.9rem}
+ .hangar ul{grid-template-columns:repeat(3,auto)}
+ .hangar button{padding:.3rem .55rem;font-size:1rem}
 }
 @media (prefers-reduced-motion:reduce){.show img.new{animation:none}}
 .open h1{margin-bottom:1.1rem}
